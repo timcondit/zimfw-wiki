@@ -12,8 +12,8 @@ The associated framework settings and raw results can be seen by clicking the na
 | --------- | ---- | ------ | -------- |
 | [oh-my-zsh](https://github.com/Eriner/zim/wiki/Speed#oh-my-zsh) | 1.276 | 1.274 | 0.007 |
 | [zplug](https://github.com/Eriner/zim/wiki/Speed#zplug) | 1.135 | 1.137 | 0.007 |
-| [Prezto](https://github.com/Eriner/zim/wiki/Speed#Prezto) | 1.018 | 1.018 | 0.003 |
-| [Zim](https://github.com/Eriner/zim/wiki/Speed#Zim) | **0.589** | 0.588 | 0.003 |
+| [Prezto](https://github.com/Eriner/zim/wiki/Speed#prezto) | 1.018 | 1.018 | 0.003 |
+| [Zim](https://github.com/Eriner/zim/wiki/Speed#zim) | **0.589** | 0.588 | 0.003 |
 
 ### oh-my-zsh
 
