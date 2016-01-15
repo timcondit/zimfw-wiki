@@ -28,10 +28,10 @@ The average startup time for zim is: 0.055364545454545944
 
 #### Laptop (SSD, Lenovo X1 Carbon Gen 3)
 ```
-The average startup time for oh-my-zsh is: 0.08309999999999937
-The average startup time for zplug is: 0.090759999999999993
-The average startup time for prezto is: 0.071940000000000004
-The average startup time for zim is: 0.053629999999999969
+The average startup time for oh-my-zsh is: 0.085321605550050306
+The average startup time for zplug is: 0.09151599999999695
+The average startup time for prezto is: 0.071930000000000077
+The average startup time for zim is: 0.053609999999999602
 ```
 
 #### Server (HDD, Intel 8-core @2.4GHz)
