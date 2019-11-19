@@ -4,23 +4,23 @@ Here is a sample of themes. To list all the available themes, run `prompt -l`. E
 
 ## Previews
 
-##### Steeef
-![Steeef Theme][theme_steeef]
+### eriner
+![eriner theme]
 
-##### Eriner
-![Eriner Theme][theme_eriner]
+### gitster
+![gitster theme]
 
-##### Minimal
-![Minimal Theme][theme_minimal]
+### magicmace
+![magicmace theme]
 
-##### Liquidprompt
-![Liquidprompt][theme_liquidprompt]
+### minimal
+![minimal theme]
 
-##### Gitster
-![Gitster Theme][theme_gitster]
+### steeef
+![steeef theme]
 
-[theme_minimal]: http://i.eriner.me/zim_prompt_minimal.png
-[theme_eriner]: https://i.eriner.me/zim_prompt_eriner.png
-[theme_liquidprompt]: http://i.eriner.me/zim_prompt_liquidprompt.png
-[theme_steeef]: http://i.eriner.me/zim_prompt_steeef.png
-[theme_gitster]: http://i.eriner.me/zim_prompt_gitster.png
+[eriner theme]: https://zimfw.github.io/images/prompts/eriner.png
+[gitster theme]: https://zimfw.github.io/images/prompts/gitster.png
+[magicmace theme]: https://zimfw.github.io/images/prompts/magicmace.png
+[minimal theme]: https://zimfw.github.io/images/prompts/s1ck94.png
+[steeef theme]: https://zimfw.github.io/images/prompts/steeef.png
