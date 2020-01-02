@@ -1,26 +1,18 @@
-# Themes
-
 Here is a sample of themes. To list all the available themes, run `prompt -l`. Execute `prompt theme_name` to test out a theme. Once you've found a theme you like, add it to your `.zimrc` like this: `zprompt_theme='eriner'`.
 
 ## Previews
 
 ### eriner
-![eriner theme]
+<img width="706" src="https://zimfw.github.io/images/prompts/eriner@2.png">
 
 ### gitster
-![gitster theme]
+<img width="706" src="https://zimfw.github.io/images/prompts/gitster@2.png">
 
 ### magicmace
-![magicmace theme]
+<img width="706" src="https://zimfw.github.io/images/prompts/magicmace@2.png">
 
 ### minimal
-![minimal theme]
+<img width="706" src="https://zimfw.github.io/images/prompts/s1ck94@2.png">
 
 ### steeef
-![steeef theme]
-
-[eriner theme]: https://zimfw.github.io/images/prompts/eriner.png
-[gitster theme]: https://zimfw.github.io/images/prompts/gitster.png
-[magicmace theme]: https://zimfw.github.io/images/prompts/magicmace.png
-[minimal theme]: https://zimfw.github.io/images/prompts/s1ck94.png
-[steeef theme]: https://zimfw.github.io/images/prompts/steeef.png
+<img width="706" src="https://zimfw.github.io/images/prompts/steeef@2.png">
