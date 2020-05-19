@@ -14,5 +14,8 @@ Here is a sample of themes. Add `zmodule <prompt>` to your .zimrc and run `zimfw
 ### [s1ck94](https://github.com/zimfw/s1ck94)
 <img width="706" src="https://zimfw.github.io/images/prompts/s1ck94@2.png">
 
+### [sorin](https://github.com/zimfw/sorin)
+<img width="706" src="https://zimfw.github.io/images/prompts/sorin@2.png">
+
 ### [steeef](https://github.com/zimfw/steeef)
 <img width="706" src="https://zimfw.github.io/images/prompts/steeef@2.png">
