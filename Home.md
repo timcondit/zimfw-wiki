@@ -1,5 +1,5 @@
   * [Modules](https://zimfw.sh/docs/modules/)
   * [Themes](https://zimfw.sh/docs/themes/)
-  * [Speed!](https://github.com/Eriner/zim/wiki/Speed)
-  * [Code Style Guide](https://github.com/Eriner/zim/wiki/Code-Style-Guide)
-  * Troubleshooting
+  * [Speed!](https://github.com/zimfw/zimfw/wiki/Speed)
+  * [Code Style Guide](https://github.com/zimfw/zimfw/wiki/Code-Style-Guide)
+  * [Troubleshooting](https://github.com/zimfw/zimfw/wiki/Troubleshooting)
