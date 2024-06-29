@@ -1,6 +1,6 @@
 ## Completion is not working
 
-If you are using the `completion` module, there can be a conflict if other scripts are calling `compinit` too.
+If you are using the `completion` module, there can be a conflict if other scripts are calling `compinit` too. Also, if you’re using this module, your should not do `source ~/.zshrc` when you want to reload your shell configuration, as this will cause `compinit` to be called twice. Do `exec zsh` instead.
 
 In case you're getting a "warning: compinit being called again after completion module at .../modules/completion/init.zsh" mentioning Zim's completion module, then possibly this means your `${ZIM_HOME}/init.zsh script` in being sourced twice. Double check your `~/.zshrc` file.
 
